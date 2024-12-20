@@ -80,6 +80,9 @@ Les statistiques par catégorie.
 
 ## 5. Gestion des erreurs utilisateur
 
+**Résumé** : Générer un fichier CSV contenant un récapitulatif des stocks avec statistiques globales et par catégorie.
+
+**Explication** : Le programme calcule le total des produits, des quantités et des valeurs pour l’ensemble des stocks. Il génère un fichier CSV exportable avec ces données et des statistiques regroupées par catégorie.
 
 Spécifique : Gérer les erreurs courantes comme les fichiers manquants ou les données invalides.
 Mesurable : Retourne un message clair et concis pour chaque erreur détectée.
